@@ -60,10 +60,11 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Documentation new new
-            baizid
+            Documentation new new baizid minus1
+            gfdh
           </a>
         </div>
+        add
       </main>
     </div>
   );

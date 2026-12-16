@@ -8,6 +8,6 @@ export default function page() {
   return <div>abut us
 
     minusd
-    gdfgdcdfgf
+   
   </div>;
 }

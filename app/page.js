@@ -60,7 +60,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Documentation
+            Documentation new newwwwwwwwwwww
           </a>
         </div>
       </main>

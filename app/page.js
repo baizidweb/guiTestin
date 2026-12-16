@@ -60,7 +60,8 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Documentation new newwwwwwwwwwww
+            Documentation new new
+            baizid
           </a>
         </div>
       </main>

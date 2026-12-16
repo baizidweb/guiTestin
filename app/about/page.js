@@ -7,7 +7,7 @@ export const metadata = {
 export default function page() {
   return <div>abut us
 
-    minusd
+    minusddfgdf
    
   </div>;
 }

@@ -5,5 +5,8 @@ export const metadata = {
 };
 // =======================
 export default function page() {
-  return <div>abut us</div>;
+  return <div>abut us
+
+    added
+  </div>;
 }

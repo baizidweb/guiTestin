@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
 const navigation = [
   { label: "Home", href: "/" },
   { label: "Explore", href: "/#explore" },
@@ -5,9 +9,28 @@ const navigation = [
 ];
 
 export default function Navbar() {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 24);
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-50 border-b border-indigo-500 bg-indigo-600">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 sm:h-20">
+    <header
+      className={`sticky top-0 z-50 border-b border-indigo-500 bg-indigo-600 transition-shadow duration-300 motion-reduce:transition-none ${
+        isScrolled ? "shadow-lg shadow-indigo-950/10" : "shadow-none"
+      }`}
+    >
+      <div
+        className={`mx-auto flex max-w-6xl items-center justify-between px-6 transition-[height] duration-300 ease-in-out motion-reduce:transition-none ${
+          isScrolled ? "h-14 sm:h-16" : "h-16 sm:h-20"
+        }`}
+      >
         <a
           href="/"
           className="inline-flex items-center gap-2 rounded-lg text-xl font-bold tracking-tight text-white transition hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
@@ -26,7 +49,7 @@ export default function Navbar() {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-indigo-100 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-indigo-600"
+              className="text-sm font-medium text-indigo-100 transition-colors duration-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-indigo-600"
             >
               {item.label}
             </a>
@@ -36,7 +59,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <a
             href="/#explore"
-            className="inline-flex items-center justify-center rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-indigo-700 transition hover:bg-indigo-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
+            className="inline-flex items-center justify-center rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-indigo-700 transition-colors duration-200 hover:bg-indigo-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
           >
             Get started
             <span aria-hidden="true" className="ml-2">→</span>
@@ -44,7 +67,7 @@ export default function Navbar() {
         </div>
 
         <details className="group relative md:hidden">
-          <summary className="flex size-10 cursor-pointer list-none items-center justify-center rounded-lg border border-white/40 text-white transition hover:bg-indigo-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white [&::-webkit-details-marker]:hidden">
+          <summary className="flex size-10 cursor-pointer list-none items-center justify-center rounded-lg border border-white/40 text-white transition-colors duration-200 hover:bg-indigo-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white [&::-webkit-details-marker]:hidden">
             <span className="sr-only">Open navigation menu</span>
             <svg
               aria-hidden="true"
@@ -76,14 +99,14 @@ export default function Navbar() {
               <a
                 key={item.label}
                 href={item.href}
-                className="block rounded-md px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-700"
+                className="block rounded-md px-4 py-3 text-sm font-medium text-slate-700 transition-colors duration-200 hover:bg-indigo-50 hover:text-indigo-700"
               >
                 {item.label}
               </a>
             ))}
             <a
               href="/#explore"
-              className="mt-2 flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition hover:bg-indigo-700"
+              className="mt-2 flex items-center justify-center rounded-lg bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-indigo-700"
             >
               Get started
               <span aria-hidden="true" className="ml-2">→</span>

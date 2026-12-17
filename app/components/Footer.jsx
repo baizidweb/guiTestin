@@ -71,7 +71,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p> GuiTestin. All rights reserved.</p>
+          <p>©  GuiTestin. All rights reserved.</p>
           <p>Made with care.</p>
         </div>
       </div>

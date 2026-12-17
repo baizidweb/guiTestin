@@ -22,7 +22,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 border-b border-indigo-500 bg-indigo-600 transition-shadow duration-300 motion-reduce:transition-none ${
+      className={`sticky top-0 z-50 border-b border-indigo-500 bg-white transition-shadow duration-300 motion-reduce:transition-none ${
         isScrolled ? "shadow-lg shadow-indigo-950/10" : "shadow-none"
       }`}
     >
@@ -33,10 +33,10 @@ export default function Navbar() {
       >
         <a
           href="/"
-          className="inline-flex items-center gap-2 rounded-lg text-xl font-bold tracking-tight text-white transition hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
+          className="inline-flex items-center gap-2 rounded-lg text-xl font-bold tracking-tight text-black transition hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
           aria-label="GuiTestin home"
         >
-          <span className="grid size-9 place-items-center rounded-lg bg-white text-base font-extrabold text-indigo-600">
+          <span className="grid size-9 place-items-center rounded-lg bg-indigo-600 text-base font-extrabold text-white">
             G
           </span>
           <span>
@@ -49,7 +49,7 @@ export default function Navbar() {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-indigo-100 transition-colors duration-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-indigo-600"
+              className="text-sm font-medium text-indigo-500 transition-colors duration-200 hover:text-indigo-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-indigo-600"
             >
               {item.label}
             </a>

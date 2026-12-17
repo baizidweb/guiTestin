@@ -7,6 +7,7 @@ export default function Navbar() {
         <li>item 03</li>
         <li>item 04</li>
         <li>item 05</li>
+        <li>item 06</li>
       </ul>
     </div>
   );

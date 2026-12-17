@@ -6,18 +6,18 @@ const navigation = [
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-indigo-500 bg-indigo-600">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 sm:h-20">
         <a
           href="/"
-          className="inline-flex items-center gap-2 rounded-lg text-xl font-bold tracking-tight text-slate-950 transition hover:text-indigo-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+          className="inline-flex items-center gap-2 rounded-lg text-xl font-bold tracking-tight text-white transition hover:text-indigo-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
           aria-label="GuiTestin home"
         >
-          <span className="grid size-9 place-items-center rounded-lg bg-indigo-600 text-base font-extrabold text-white">
+          <span className="grid size-9 place-items-center rounded-lg bg-white text-base font-extrabold text-indigo-600">
             G
           </span>
           <span>
-            GuiTestin<span className="text-indigo-600">.</span>
+            GuiTestin<span className="text-indigo-200">.</span>
           </span>
         </a>
 
@@ -26,7 +26,7 @@ export default function Navbar() {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-slate-600 transition hover:text-indigo-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-4"
+              className="text-sm font-medium text-indigo-100 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-indigo-600"
             >
               {item.label}
             </a>
@@ -36,7 +36,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <a
             href="/#explore"
-            className="inline-flex items-center justify-center rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+            className="inline-flex items-center justify-center rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-indigo-700 transition hover:bg-indigo-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-600"
           >
             Get started
             <span aria-hidden="true" className="ml-2">→</span>
@@ -44,7 +44,7 @@ export default function Navbar() {
         </div>
 
         <details className="group relative md:hidden">
-          <summary className="flex size-10 cursor-pointer list-none items-center justify-center rounded-lg border border-slate-200 text-slate-700 transition hover:border-indigo-300 hover:text-indigo-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 [&::-webkit-details-marker]:hidden">
+          <summary className="flex size-10 cursor-pointer list-none items-center justify-center rounded-lg border border-white/40 text-white transition hover:bg-indigo-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white [&::-webkit-details-marker]:hidden">
             <span className="sr-only">Open navigation menu</span>
             <svg
               aria-hidden="true"

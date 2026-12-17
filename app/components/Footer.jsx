@@ -1,3 +1,5 @@
 export default function Footer() {
-  return <div className="bg-amber-600 p-10 text-center text-xl">Footerhfgh fh</div>;
+  return (
+    <div className="bg-amber-600 p-10 text-center text-xl">Footer fh</div>
+  );
 }

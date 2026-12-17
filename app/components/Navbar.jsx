@@ -3,9 +3,9 @@ export default function Navbar() {
     <div className="bg-red-600 p-4 text-white">
       <ul className="flex gap-4">
         <li>item 01</li>
-        <li>item 01</li>
-        <li>item 01</li>
-        <li>item 01</li>
+        <li>item 02</li>
+        <li>item 03</li>
+        <li>item 04</li>
       </ul>
     </div>
   );

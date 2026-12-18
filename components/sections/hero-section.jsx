@@ -9,8 +9,8 @@ export default function HeroSection() {
       <div className="mx-auto grid min-h-155 max-w-7xl items-center gap-14 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-28">
         <div className="max-w-2xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium tracking-wide text-indigo-200">
-            <span className="size-1.5 rounded-full bg-indigo-400" />
-            A fresh start for your next project
+            <span className="size-1.5 rounded-full bg-indigo-400" />A fresh
+            start for your next project
           </span>
 
           <h1 className="mt-7 text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
@@ -46,7 +46,9 @@ export default function HeroSection() {
               <span className="size-2.5 rounded-full bg-rose-400" />
               <span className="size-2.5 rounded-full bg-amber-300" />
               <span className="size-2.5 rounded-full bg-emerald-400" />
-              <span className="ml-auto text-xs text-neutral-400">Your next idea</span>
+              <span className="ml-auto text-xs text-neutral-400">
+                Your next idea
+              </span>
             </div>
 
             <div className="py-10">
@@ -61,7 +63,9 @@ export default function HeroSection() {
             </div>
 
             <div className="flex items-center justify-between border-t border-white/10 pt-5">
-              <span className="text-xs text-neutral-400">Built one step at a time</span>
+              <span className="text-xs text-neutral-400">
+                Built one step at a time
+              </span>
               <span className="rounded-full bg-indigo-400/15 px-3 py-1 text-xs font-medium text-indigo-200">
                 Ready to build
               </span>

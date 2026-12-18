@@ -1,12 +1,10 @@
-import SiteHeader from "@/components/layout/site-header";
-import SiteFooter from "@/components/layout/site-footer";
+import Footer from "@/components/layout/footer";
 
 export default function StoreLayout({ children }) {
   return (
     <>
-      <SiteHeader />
       <main className="min-h-[70vh]">{children}</main>
-      <SiteFooter />
+      <Footer />
     </>
   );
 }

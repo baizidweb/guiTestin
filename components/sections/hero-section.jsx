@@ -3,10 +3,10 @@ export default function HeroSection() {
     <section className="relative isolate overflow-hidden bg-neutral-950 text-white">
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,_rgba(99,102,241,0.28),_transparent_55%)]"
+        className="absolute inset-0 -z-10 Warning: The class `bg-[radial-gradient(ellipse_at_top_right,_rgba(99,102,241,0.28),_transparent_55%)]` can be written as `bg-[radial-gradient(ellipse_at_top_right,rgba(99,102,241,0.28),transparent_55%)]`"
       />
 
-      <div className="mx-auto grid min-h-[620px] max-w-7xl items-center gap-14 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-28">
+      <div className="mx-auto grid min-h-155 max-w-7xl items-center gap-14 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-28">
         <div className="max-w-2xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-medium tracking-wide text-indigo-200">
             <span className="size-1.5 rounded-full bg-indigo-400" />

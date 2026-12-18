@@ -1,8 +1,8 @@
-import Container from "@/components/ui/container";
+
 
 export default function HomePage() {
   return (
-    <Container>
+   
       <section className="flex min-h-[65vh] flex-col items-center justify-center py-20 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-neutral-500">
           Next.js starter
@@ -15,6 +15,6 @@ export default function HomePage() {
           on top of this simple, responsive starting point.
         </p>
       </section>
-    </Container>
+   
   );
 }

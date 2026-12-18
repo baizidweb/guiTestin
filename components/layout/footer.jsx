@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t border-neutral-200 bg-green-900">
       <div className="container mx-auto px-4 py-6">
         <p className="text-sm text-white">
-          © {new Date().getFullYear()} GUI Testin. All rights reserved.
+          © {new Date().getFullYear()} GUI Testin. All rights reserved.f
         </p>
       </div>
     </footer>

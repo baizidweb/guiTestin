@@ -8,7 +8,9 @@ export default function Subscribe() {
 
   function handleSubmit(event) {
     event.preventDefault();
-    setMessage("Thanks for your interest! Email subscriptions are not connected yet.");
+    setMessage(
+      "Thanks for your interest! Email subscriptions are not connected yet.",
+    );
     setEmail("");
   }
 
@@ -23,14 +25,12 @@ export default function Subscribe() {
             Get updates in your inbox.
           </h2>
           <p className="mt-3 text-sm leading-6 text-indigo-100 sm:text-base">
-            Subscribe to receive our latest news, updates, and occasional offers.
+            Subscribe to receive our latest news, updates, and occasional
+            offers.
           </p>
         </div>
 
-        <form
-          onSubmit={handleSubmit}
-          className="w-full max-w-lg"
-        >
+        <form onSubmit={handleSubmit} className="w-full max-w-lg">
           <div className="flex flex-col gap-3 rounded-lg bg-white p-2 sm:flex-row">
             <label htmlFor="subscribe-email" className="sr-only">
               Email address

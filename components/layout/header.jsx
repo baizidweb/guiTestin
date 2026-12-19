@@ -1,6 +1,6 @@
 export default function Header() {
   return (
-    <header className="border-b border-neutral-200 bg-indigo-600">
+    <header className=" bg-indigo-600">
       <div className="container mx-auto flex items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <a href="/" className="text-xl font-bold tracking-tight text-white">
           GUI Testin
